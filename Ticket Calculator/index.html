@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <h1>Ticket Calculator</h1>
+    <div class="Adults">
+      <div>
+        <p>Total Adult Tickets</p>
+        <input type="number" min="0" max="100" id="num1"/>
+      </div>
+      <div>
+        <p>Ticket price</p>
+        <input type="text" id="num3"/>
+      </div>
+      <div>
+       <p>Movie screening</p>
+       <form>
+         <label for="Movie screening"></label>
+         <select id="Adult Screening" name="Adult Screening">
+           <option value="Early Bird ">Early Bird </option>
+           <option value="Standard ">Standard </option>
+           <option value="Night Showing ">Night Showing </option>
+         </select>
+       </form>
+      </div>
+    </div>
+  <div class="Children">
+    <div>
+     <p>Total Children's Tickets</p>
+     <input type="number" min="0" max="100" id="num2"/>
+    </div>
+    <div>
+     <p>Ticket price</p>
+     <input type="text" id="num4"/>
+    </div>
+    <div>
+     <p>Movie screening</p>
+     <form>
+       <label for="Movie screening"></label>
+       <select id="Children Screening" name="Children Screening">
+         <option value="Early Bird ">Early Bird </option>
+         <option value="Standard ">Standard </option>
+         <option value="Night Showing ">Night Showing </option>
+       </select>
+     </form>
+    </div>
+  </div>
+  <div class="calculate">
+    <p>Total cost of Tickets</p>
+    <button onclick="calculate()">Calculate</button>
+    <p id="answer"></p>
+  </div>
+ 
+  
+</body>
+</html> 
+
+<script src="calculate.js"></script>

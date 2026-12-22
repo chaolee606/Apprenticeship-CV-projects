@@ -1,0 +1,65 @@
+*{
+   box-sizing: border-box;
+   font-family: Rubik;
+}
+
+body {
+    background-image: url("pic.png");
+}
+  
+h1 {
+    background-color: red;
+    color: white;  
+    text-align: center;
+    font-weight: 80opx;
+    
+}
+
+.Adults {
+    display: flex;
+    gap: 49px;
+    justify-content: space-around;
+}
+
+.Adults div {
+    
+}
+
+input, select {
+    width: 100%;
+}
+
+.Children {
+    display: flex;
+    gap: 49px;
+    justify-content: space-around;
+    padding-top: 50px;
+}
+
+#operator {
+    width: 5%;
+}
+
+button {
+    margin-top: 20px;
+    display: block;
+    background-color:red ;
+    border: 0px;
+    color: white;
+    font-size: 20px;
+}
+
+.calculate {
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+p {
+    color: white;
+    font-size: x-large;
+}
+
+@font-face {
+    font-family:Rubik;
+    src:url("Rubik-VariableFont_wght.ttf")
+}
