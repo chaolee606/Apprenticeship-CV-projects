@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#home-screen {
+    background-image: url("weather background image.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+}
+
+body {
+    background: linear-gradient(rgb(11, 132, 231), rgb(75, 75, 82));
+    min-height: 100vh;
+}
+
+#location{
+    padding: 10px;
+    margin-top: 50px;
+    margin-left: 50px;
+    border-radius: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    
+}
+
+input{
+    background-color: rgb(212, 200, 200);
+    border: none;
+    outline: none;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+#button{
+    padding: 10px;
+    border-radius: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+}
+
+#button:hover{
+    color: gray;
+}
+
+#weather{
+    padding: 20px;
+    margin-top: 30px;
+    margin-left: 640px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 70px;
+
+    background-color: rgba(12, 157, 224, 0.507);
+    border-radius: 8px;
+    text-align: center;
+    width: 15%;
+    display: none;
+}
+
+#forecast{
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    margin-top: 30px;
+    width: 50%;
+    margin-left: 370px;
+}
+
+#forecast h1, #forecast p {
+    font-size: medium;
+}
+
+#forecast div{
+    background-color: rgba(0, 0, 0, 0.507);
+    border-radius: 8px;
+    text-align: center;
+    width: 33%;
+}
+
+#current-location{
+    margin-left: 720px;
+    margin-top: 30px;
+    font-weight: bolder;
+    font-size: 20px;
+    color: white;
+}
+
+footer{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    background-color: rgba(98, 167, 223, 0.952);
+    display: flex;
+    gap: 10px;
+    margin-top: 250px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p{
+    margin-left: 40px;
+    text-align: center;
+}
+
+footer img {
+    width: 20%;
+}
+
+
+
+/* Second page */
+
+#forecasts{
+    color: white;
+    gap: 0px;
+    text-align: center;
+    margin-left: 10px;
+    margin-bottom: 10px;
+
+    width: 30%;
+    
+}
+
+#forecasts div {
+    background-color: rgba(0, 0, 0, 0.432);
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+#forecasts p{
+    margin-bottom: 30px;
+}
+
+#times{
+    color: white;
+     gap: 0px;
+}
+
+#times p{
+    margin-bottom: 30px;
+    padding: 34px 0px 34px 0px;
+}
+
+.weather-forecasts{
+    display: flex;
+    gap: 200px;
+}
+
+h1{
+    color: white;
+
+    padding-top:  30px;
+}
+
+#forecast-title {
+     margin-left: 60px;
+}
+
+#condition-readings{
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px 10px; 
+    margin-left: 150px;
+    margin-top: 20px;
+    font-size: 15px;
+    width: 100px;
+    display: none;
+}
+
+
+
+/* Third page */
+
+h2{
+    color: white;
+    margin-left: 760px;
+    padding-top:  30px;
+}
+
+#warning{
+    color: rgb(0, 0, 0);
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+#more-info{
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px 10px;
+}
+
+.weather-alerts {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 300px;
+    margin-left: 640px;
+    background-color: white;
+    padding-bottom: 20px;
+    margin-top: 20px;
+}
+
+  .weather-alerts button{
+    margin-left: 100px;
+    margin-top: 10px;
+  }
+
+  .weather-alerts h3{
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    justify-content: center;
+}
+
+#alerts{
+    margin-top: 40px;
+    margin-left: 10px;
+    line-height: 1.8;
+    border: 2px solid black;
+    width: 400px;
+    border-radius: 20px;
+    padding-left: 10px;
+    background-color: white;
+    display: none;
+}
+
+#area-name{
+    margin-left: 80px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+
+.title {
+  background-color: orange;
+  padding-left: 10px;   /* Moves text right */
+  padding-top: 10px;    /* Moves text down */
+  text-align: center;
+}
+
+/* fourth page*/
+
+h4{
+    color: black;
+    margin-left: 160px;
+    padding-top:  30px;
+    font-size: 30px;
+}
+
+h5{
+    color: white;
+    padding-top:  30px;
+    font-size: 20px;
+}
+
+.units{
+    margin-top: 20px;
+    border: 2px solid black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(132, 179, 241);
+    display: flex;
+    justify-content: space-between;
+}
+
+.theme{
+    margin-top: 20px;
+    border: 2px solid black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(132, 179, 241);
+    display: flex;
+}
+
+.theme label{
+    margin-left: 10px;
+}
+.theme input{
+    margin-left: 200px;
+}
+
+#dark{
+    margin-left: 30px;
+}
+
+.notify{
+    margin-top: 20px;
+    border: 2px solid black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(132, 179, 241);
+    display: flex;
+    justify-content: space-between;
+}
+
+.manage{
+    margin-top: 20px;
+    border: 2px solid black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(132, 179, 241);
+    display: flex;
+    justify-content: space-between;
+}
+
+.about{
+    margin-top: 20px;
+    border: 2px solid black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(132, 179, 241);
+    display: flex;
+    justify-content: space-between;
+}
+
+/*Fifth page*/
+#about-app{
+    color: white;
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
+#back{
+     color: white;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px 10px; 
+    margin-left: 650px;
+    margin-top: 60px;
+    font-size: 15px;
+    width: 100px;
+}
+
+/* Sixth page */
+ #details p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: white;
+    margin-top: 30px;
+    margin-left: 170px;
+ }
+
+ .alert-details{
+    display: flex;
+    gap: 200px;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+#conditions{
+    color: white;
+     gap: 0px;
+     text-align: center;
+}
+
+#conditions p{
+    margin-bottom: 30px;
+    padding: 34px 0px 34px 0px;
+}
+
+#readings{
+    color: white;
+     gap: 0px;
+}
+
+#readings p{
+    margin-bottom: 30px;
+    padding: 34px 0px 34px 0px;
+}
+
+#return{
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px 10px; 
+    margin-left: 150px;
+    margin-top: 30px;
+    font-size: 15px;
+    width: 100px;
+}
+
+
